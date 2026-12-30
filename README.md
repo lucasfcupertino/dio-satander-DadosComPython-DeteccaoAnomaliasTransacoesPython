@@ -26,6 +26,12 @@ Projeto desenvolvido para o desafio de Machine Learning da DIO, focado em classi
 ## Limiar de Decisão
 - **Limiar escolhido:** `0.3` (reduzido de `0.5` no `Pipeline` para testar a sensibilidade na detecção de fraudes).
 
+## Gráficos de Avaliação (Regressão Logística)
+
+| Curva ROC | Curva Precision-Recall |
+| :---: | :---: |
+| ![ROC Curve](assets/roc_curve.png) | ![Precision-Recall Curve](assets/precision_recall_curve.png) |
+
 ## Como Executar
 
 1. Clone o repositório e entre na pasta:
